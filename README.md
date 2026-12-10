@@ -7,6 +7,10 @@ approximate the boundary of a regular polygon.
 The proposed construction uses radial accordion folding
 with 2n creases for a regular polygon with n vertices.
 
+## Research Status
+
+This repository accompanies an ongoing research project. The associated manuscript is currently in preparation. The code and mathematical formalization may be updated as the research progresses.
+
 ## Construction
 
 ![Polygon construction](lean_model_check.png)
