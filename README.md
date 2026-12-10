@@ -66,6 +66,7 @@ can be changed at the beginning of the Python file.
 and <a href="https://github.com/lopezkor000" target="_blank" rel="noopener noreferrer">Koriel Lopez</a>
 
 Under the supervision of <a href="https://webapps.utrgv.edu/aa/dm/#/user/timothy.wylie" target="_blank" rel="noopener noreferrer">Dr. Wylie</a>
+
 University of Texas Rio Grande Valley
 
 CSCI 8324 Computational Geometry | Fall 2026
