@@ -60,10 +60,10 @@ can be changed at the beginning of the Python file.
 
 ## Authors
 
-<a href="https://github.com/agandar1" target="_blank" rel="noopener">Adan Gandarilla</a>, <a href="https://github.com/ggutie53" target="_blank" rel="noopener">
+<a href="https://github.com/agandar1" target="_blank" rel="noopener noreferrer">Adan Gandarilla</a>, <a href="https://github.com/ggutie53" target="_blank" rel="noopener noreferrer">
  Gabby Gutierrez
-</a>, <a href="https://github.com/markonbase" target="_blank" rel="noopener">Mark Hernandez</a>,
-and <a href="https://github.com/lopezkor000" target="_blank" rel="noopener">Koriel Lopez</a>
+</a>, <a href="https://github.com/markonbase" target="_blank" rel="noopener noreferrer">Mark Hernandez</a>,
+and <a href="https://github.com/lopezkor000" target="_blank" rel="noopener noreferrer">Koriel Lopez</a>
 
 University of Texas Rio Grande Valley
 
